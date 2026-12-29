@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Manrope", sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2em;
+    color: whitesmoke;
+    background-color: rgba(255, 255, 255, 0.20);
+    border-radius: 2em;
+    padding: 4em 3em;
+}
+
+.title{
+    font-size: 3em;
+}
+
+hr{
+    width: 100%;
+    background-color: white;
+    height: 5px;
+    border-radius: 1em;
+    border: none;
+}
+
+.timer{
+    font-size: 10em;
+    font-weight: 500;
+}
+
+.button-wrapper{
+    display: flex;
+    gap: 1em;
+}
+
+button{
+    font-size: 2em;
+    font-weight: 200;
+    letter-spacing: 1px;
+    padding: 0.5em 1.5em;
+    border-radius: 0.5em;
+    border: none;
+    color: whitesmoke;
+    cursor: url('/wizard_cursor_32x32.png'), pointer;
+    transition: 0.2s ease-in-out;
+}
+
+button:hover{
+    transform: translateY(-10px);
+}
+
+#start{
+    background-color: rgba(163, 212, 164, 0.9);
+}
+#pause{
+    background-color: rgba(242, 163, 87, 0.9);
+}
+#reset{
+    background-color: rgba(77, 146, 156, 0.9);
+}

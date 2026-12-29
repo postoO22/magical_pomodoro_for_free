@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    cotent="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-image: 
+                linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                /* radial-gradient(circle, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 0.9) 100%), */
+                url('pic2.jpg');
+            /* preventing da image from repeat like grid */
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="title">🍂Pomodoro Timer🍂</h1>
+        <hr>
+        <p class="timer" id="timer">25:00</p>
+        <label for="timeSlider">Set Minutes: <span id="sliderValue">25</span></label>
+        <input type="range" id="timeSlider" min="1" max="60" value="25">
+        
+        <div class ="button-wrapper">
+            <button id="start">Start</button>
+            <button id="pause">Pause</button>
+            <button id="reset">Reset</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
